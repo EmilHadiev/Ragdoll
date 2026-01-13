@@ -13,6 +13,12 @@ public class CutInstaller : MonoInstaller
         BindCutPartContainer();
         BindMouseBehaviour();
         BindCutPartExplosion();
+        BindCutLogic();
+    }
+
+    private void BindCutLogic()
+    {
+        Container.BindInterfacesAndSelfTo<CutLogic>().AsSingle().NonLazy();
     }
 
     private void BindCutPartExplosion()

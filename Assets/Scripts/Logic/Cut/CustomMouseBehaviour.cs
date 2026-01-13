@@ -5,7 +5,7 @@ using Zenject;
 
 namespace DynamicMeshCutter
 {
-    public class CustomMouseBehaviour : CutterBehaviour, ICustomMouseBehaviour
+    public class CustomMouseBehaviour : CutterBehaviour, ICutMouseBehaviour
     {
         private const int LeftMouseButton = 0;
 
