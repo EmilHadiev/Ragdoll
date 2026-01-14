@@ -15,6 +15,8 @@
 /Assets/PluginYourGames/
 /Assets/WebGLTemplates/
 /Assets/Plugins/
+/Assets/AddressableAssetsData/
+/Assets/Resources_Move/
 *.log
 
 # MemoryCaptures can get excessive in size.

@@ -4,5 +4,9 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
-  m_configObjects: {}
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/Main.unity
+    guid: 1813783e1a3edb040a665515d8b1df8c
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: d8ed853090a46bd46a333af272f438e8, type: 2}
